@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiJegyzet13c12025.mvvm.view.JegyzetInput"
+             Title="">
+    <VerticalStackLayout>
+        <Label 
+            Text="New Task" FontSize="40"
+            x:Name="labelCim"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+        <Entry x:Name="entryTitle" Placeholder="Title" PlaceholderColor="Gray" Text="{Binding AktualisTask.Title}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry x:Name="entryDescription" Placeholder="Description" PlaceholderColor="Gray" Text="{Binding AktualisTask.Description}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry x:Name="entryStatus" Placeholder="Status (eg.: to-do, doing, done)" PlaceholderColor="Gray" Text="{Binding AktualisTask.Status}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry x:Name="entryPriority" Placeholder="Priority (eg.: urgent, later)" PlaceholderColor="Gray" Text="{Binding AktualisTask.Priority}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Label Text="Due Date" HorizontalOptions="Center" Margin="10"/>
+        <DatePicker x:Name="entryDueDate" Date="{Binding AktualisTask.DueDate}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry x:Name="entryPeople" Placeholder="People (assigned to this task)" PlaceholderColor="Gray" Text="{Binding AktualisTask.People}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+
+        <Button x:Name="buttonInput" Text="Record Task" WidthRequest="200" Clicked="buttonInput_Clicked"/>
+
+    </VerticalStackLayout>
+</ContentPage>
