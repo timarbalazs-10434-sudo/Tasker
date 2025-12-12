@@ -42,4 +42,15 @@
     <SolidColorBrush x:Key="Gray600Brush" Color="{StaticResource Gray600}"/>
     <SolidColorBrush x:Key="Gray900Brush" Color="{StaticResource Gray900}"/>
     <SolidColorBrush x:Key="Gray950Brush" Color="{StaticResource Gray950}"/>
+    
+    <!--Own Color Library:-->
+
+    <Color x:Key="TwilightIndigo">#183059</Color>
+    <Color x:Key="WhiteSmoke">#F7F4F3</Color>
+    <Color x:Key="AirForceBlue">#50808E</Color>
+
+    <SolidColorBrush x:Key="TwilightIndigoBrush" Color="{StaticResource TwilightIndigo}"/>
+    <SolidColorBrush x:Key="WhiteSmokeBrush" Color="{StaticResource WhiteSmoke}"/>
+    <SolidColorBrush x:Key="AirForceBlueBrush" Color="{StaticResource AirForceBlue}"/>
+
 </ResourceDictionary>

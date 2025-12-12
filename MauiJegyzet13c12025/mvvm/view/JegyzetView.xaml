@@ -5,7 +5,7 @@
              Title="">
 
     <Grid RowDefinitions=".1*,.8*,.2*,.2*,.2*">
-        <Label Text="Planner App" FontSize="30" FontAttributes="Bold" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+        <Label Text="Planner App"  FontSize="30" FontAttributes="Bold" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
 
         <CollectionView Grid.Row="1"
                 ItemsSource="{Binding TasksColl}"
@@ -16,7 +16,7 @@
 
             <CollectionView.ItemTemplate>
                 <DataTemplate>
-                    <Border BackgroundColor="LightGreen"
+                    <Border BackgroundColor="{StaticResource AirForceBlue}"
                     StrokeShape="RoundRectangle 5,5,5,5"
                     Margin="5"
                     Padding="10">
@@ -24,30 +24,30 @@
                         <Grid ColumnDefinitions="*, *"
                       RowDefinitions="Auto, Auto, Auto, Auto">
 
-                            <Label Grid.Column="0" Grid.Row="0" FontAttributes="Bold" Text="{Binding Title}" HorizontalOptions="Center" Margin="5"/>
-                            <Label Grid.Column="1" Grid.Row="0" Text="{Binding Description}" HorizontalOptions="Center" Margin="5"/>
+                            <Label FontFamily="GeistExtraLight" Grid.Column="0" Grid.Row="0" FontAttributes="Bold" Text="{Binding Title}" HorizontalOptions="Center" Margin="5"/>
+                            <Label FontFamily="GeistExtraLight" Grid.Column="1" Grid.Row="0" Text="{Binding Description}" HorizontalOptions="Center" Margin="5"/>
 
-                            <Label Grid.Column="0" Grid.Row="1" Text="{Binding Status}" HorizontalOptions="Center" Margin="5"/>
-                            <Label Grid.Column="1" Grid.Row="1" Text="{Binding Priority}" HorizontalOptions="Center" Margin="5"/>
+                            <Label FontFamily="GeistExtraLight" Grid.Column="0" Grid.Row="1" Text="{Binding Status}" HorizontalOptions="Center" Margin="5"/>
+                            <Label FontFamily="GeistExtraLight" Grid.Column="1" Grid.Row="1" Text="{Binding Priority}" HorizontalOptions="Center" Margin="5"/>
 
 
                             <VerticalStackLayout Grid.Column="0" Grid.Row="2" HorizontalOptions="Center">
-                                <Label Text="Due Date:" />
-                                <DatePicker Date="{Binding DueDate}" />
+                                <Label FontFamily="GeistExtraLight" Text="Due Date:" />
+                                <DatePicker FontFamily="GeistExtraLight" Date="{Binding DueDate}" />
                             </VerticalStackLayout>
 
 
                             <VerticalStackLayout Grid.Column="1" Grid.Row="2" HorizontalOptions="Center">
-                                <Label Text="Created At:" />
-                                <DatePicker Date="{Binding CreatedAt}" />
+                                <Label FontFamily="GeistExtraLight" Text="Created At:" />
+                                <DatePicker FontFamily="GeistExtraLight" Date="{Binding CreatedAt}" />
                             </VerticalStackLayout>
 
                             <VerticalStackLayout Grid.Column="0" Grid.Row="3" HorizontalOptions="Center">
-                                <Label Text="Updated At:" />
-                                <DatePicker Date="{Binding UpdatedAt}" />
+                                <Label FontFamily="GeistExtraLight" Text="Updated At:" />
+                                <DatePicker FontFamily="GeistExtraLight" Date="{Binding UpdatedAt}" />
                             </VerticalStackLayout>
-                            
-                            <Label Grid.Column="1" Grid.Row="3" Text="{Binding People}" HorizontalOptions="Center" Margin="5"/>
+
+                            <Label FontFamily="GeistExtraLight" Grid.Column="1" Grid.Row="3" Text="{Binding People}" HorizontalOptions="Center" Margin="5"/>
                         </Grid>
 
                     </Border>
@@ -57,9 +57,9 @@
         </CollectionView>
 
 
-        <Button x:Name="newTask" Text="New Task" WidthRequest="300" HeightRequest="40" Margin="10" Grid.Row="2" Clicked="newTask_Clicked"/>
-        <Button x:Name="updateTask" Text="Update Task" WidthRequest="300" HeightRequest="40" Margin="10" Grid.Row="3" Clicked="updateTask_Clicked"/>
-        <Button x:Name="deleteTask" Text="Delete Task" WidthRequest="300" HeightRequest="40" Margin="10" Grid.Row="4" Command="{Binding DeleteCommand}" Clicked="deleteTask_Clicked"/>
+        <Button FontFamily="GeistExtraLight" BackgroundColor="{StaticResource TwilightIndigo}" TextColor="{StaticResource WhiteSmoke}" x:Name="newTask" Text="New Task" WidthRequest="300" HeightRequest="40" Margin="10" Grid.Row="2" Clicked="newTask_Clicked"/>
+        <Button FontFamily="GeistExtraLight" BackgroundColor="{StaticResource TwilightIndigo}" TextColor="{StaticResource WhiteSmoke}" x:Name="updateTask" Text="Update Task" WidthRequest="300" HeightRequest="40" Margin="10" Grid.Row="3" Clicked="updateTask_Clicked"/>
+        <Button FontFamily="GeistExtraLight" BackgroundColor="{StaticResource TwilightIndigo}" TextColor="{StaticResource WhiteSmoke}" x:Name="deleteTask" Text="Delete Task" WidthRequest="300" HeightRequest="40" Margin="10" Grid.Row="4" Command="{Binding DeleteCommand}" Clicked="deleteTask_Clicked"/>
     </Grid>
 
 

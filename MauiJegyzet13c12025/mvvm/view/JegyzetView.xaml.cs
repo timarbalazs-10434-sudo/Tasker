@@ -1,4 +1,5 @@
 using MauiJegyzet13c12025.mvvm.viewmodel;
+using Microsoft.Maui.Controls;
 
 namespace MauiJegyzet13c12025.mvvm.view;
 
@@ -26,4 +27,5 @@ public partial class JegyzetView : ContentPage
     {
 
     }
+
 }

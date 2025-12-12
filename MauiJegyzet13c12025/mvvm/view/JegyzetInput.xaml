@@ -8,17 +8,18 @@
             Text="New Task" FontSize="40"
             x:Name="labelCim"
             VerticalOptions="Center" 
-            HorizontalOptions="Center" />
+            HorizontalOptions="Center" 
+            FontFamily="GeistExtraLight"/>
 
-        <Entry x:Name="entryTitle" Placeholder="Title" PlaceholderColor="Gray" Text="{Binding AktualisTask.Title}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
-        <Entry x:Name="entryDescription" Placeholder="Description" PlaceholderColor="Gray" Text="{Binding AktualisTask.Description}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
-        <Entry x:Name="entryStatus" Placeholder="Status (eg.: to-do, doing, done)" PlaceholderColor="Gray" Text="{Binding AktualisTask.Status}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
-        <Entry x:Name="entryPriority" Placeholder="Priority (eg.: urgent, later)" PlaceholderColor="Gray" Text="{Binding AktualisTask.Priority}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry BackgroundColor="{StaticResource TwilightIndigo}" TextColor="{StaticResource WhiteSmoke}" FontFamily="GeistExtraLight" x:Name="entryTitle" Placeholder="Title" PlaceholderColor="Gray" Text="{Binding AktualisTask.Title}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry BackgroundColor="{StaticResource TwilightIndigo}" TextColor="{StaticResource WhiteSmoke}" FontFamily="GeistExtraLight" x:Name="entryDescription" Placeholder="Description" PlaceholderColor="Gray" Text="{Binding AktualisTask.Description}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry BackgroundColor="{StaticResource TwilightIndigo}" TextColor="{StaticResource WhiteSmoke}" FontFamily="GeistExtraLight" x:Name="entryStatus" Placeholder="Status (eg.: to-do, doing, done)" PlaceholderColor="Gray" Text="{Binding AktualisTask.Status}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry BackgroundColor="{StaticResource TwilightIndigo}" TextColor="{StaticResource WhiteSmoke}" FontFamily="GeistExtraLight" x:Name="entryPriority" Placeholder="Priority (eg.: urgent, later)" PlaceholderColor="Gray" Text="{Binding AktualisTask.Priority}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
         <Label Text="Due Date" HorizontalOptions="Center" Margin="10"/>
-        <DatePicker x:Name="entryDueDate" Date="{Binding AktualisTask.DueDate}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
-        <Entry x:Name="entryPeople" Placeholder="People (assigned to this task)" PlaceholderColor="Gray" Text="{Binding AktualisTask.People}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <DatePicker BackgroundColor="{StaticResource TwilightIndigo}" FontFamily="GeistExtraLight" x:Name="entryDueDate" Date="{Binding AktualisTask.DueDate}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
+        <Entry BackgroundColor="{StaticResource TwilightIndigo}" FontFamily="GeistExtraLight" x:Name="entryPeople" Placeholder="People (assigned to this task)" PlaceholderColor="Gray" Text="{Binding AktualisTask.People}" WidthRequest="300" HorizontalOptions="Center" Margin="10"/>
 
-        <Button x:Name="buttonInput" Text="Record Task" WidthRequest="200" Clicked="buttonInput_Clicked"/>
+        <Button BackgroundColor="{StaticResource TwilightIndigo}" TextColor="{StaticResource WhiteSmoke}" FontFamily="GeistExtraLight" x:Name="buttonInput" Text="Record Task" WidthRequest="200" Clicked="buttonInput_Clicked"/>
 
     </VerticalStackLayout>
 </ContentPage>

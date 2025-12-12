@@ -15,6 +15,7 @@ namespace MauiJegyzet13c12025
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                    fonts.AddFont("Geist-ExtraLight.ttf", "GeistExtraLight");
                 });
             builder.Services.AddSingleton<BaseRepository<MauiJegyzet13c12025.mvvm.model.Jegyzet>>();
 
